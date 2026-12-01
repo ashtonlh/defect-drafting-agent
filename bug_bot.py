@@ -1,0 +1,15 @@
+print("--- Bug Report Maker ---")
+
+title = input("What broke? ")
+steps = input("What did you click, step by step? ")
+expected = input("What SHOULD have happened? ")
+actual = input("What ACTUALLY happened? ")
+severity = input("How bad is it? Low / Medium / High: ")
+
+print("\n--- YOUR BUG REPORT ---")
+print(f"Title: {title}")
+print(f"Steps to Reproduce: {steps}")
+print(f"Expected: {expected}")
+print(f"Actual: {actual}")
+print(f"Severity: {severity}")
+print("--- Copy this into Jira ---")
